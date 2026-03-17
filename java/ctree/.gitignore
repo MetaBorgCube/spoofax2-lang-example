@@ -1,0 +1,6 @@
+# Things from copy-parsetable.sh
+/src/main/resources/*.tbl
+/src/main/resources/*.bin
+# Local repository in which Stratego is installed
+/repo/
+/front.jar
