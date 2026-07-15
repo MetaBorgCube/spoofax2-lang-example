@@ -41,23 +41,6 @@
         </dependency>
     </dependencies>
 
-    <repositories>
-        <repository>
-            <id>Local Repository with Stratego code from Front</id>
-            <url>file://${basedir}/repo</url>
-        </repository>
-<!--        <repository>-->
-<!--            <id>metaborg-release-repo</id>-->
-<!--            <url>https://artifacts.metaborg.org/content/repositories/releases/</url>-->
-<!--            <releases>-->
-<!--                <enabled>true</enabled>-->
-<!--            </releases>-->
-<!--            <snapshots>-->
-<!--                <enabled>false</enabled>-->
-<!--            </snapshots>-->
-<!--        </repository>-->
-    </repositories>
-
     <build>
         <plugins>
             <plugin>

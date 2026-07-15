@@ -21,6 +21,9 @@ public class Main {
 
         IStrategoTerm ctreeAST = Stratego.desugar(strategoSugarAST, ctreePath.toString());
         System.out.println(ctreeAST);
+
+        String javaResult = Stratego.compileStratego(strategoSugarAST, ctreePath.toString());
+        System.out.println(javaResult);
     }
 
 }
