@@ -25,6 +25,11 @@
             <version>${metaborg-version}</version>
         </dependency>
         <dependency>
+            <groupId>org.metaborg</groupId>
+            <artifactId>stratego.build</artifactId>
+            <version>${metaborg-version}</version>
+        </dependency>
+        <dependency>
             <groupId>stratego.lang</groupId>
             <artifactId>stratego.lang.trans</artifactId>
             <version>0.1.0</version>

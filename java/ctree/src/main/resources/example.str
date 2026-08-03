@@ -1,6 +1,13 @@
 module combine-sections
 imports libstratego-lib signatures/Stratego-Sugar
+
+signature
+  constructors
+    Specification: A -> B
+
 strategies
+
+  external sleep(|)
 
   combine-sections =
     Specification(
@@ -15,7 +22,7 @@ strategies
     Constructors(<filter(?Constructors(<id>)); concat> decls)
 
   RulesToStrategies :
-    Rules(rd*) -> Strategies(rd*)
+    Rules(rd*) -> Strategies(rd*) where <sleep> 1000
 
   InsertBSpec =
     ?(section#([decls1]), <id>)
